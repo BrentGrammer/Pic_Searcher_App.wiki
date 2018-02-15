@@ -5,7 +5,7 @@ User can log in or Register.  Error messages are displayed if user enters wrong 
 
 ## GALLERY PAGE
 User can upload photos, view their collection, update the captions and search for a photo by description (shown in the caption and searchable by the word):
-![Application Pic](https://github.com/BrentGrammer/Pic_Searcher_App/blob/master/img/apppic.JPG)Welcome to the Pic_Searcher_App wiki!
+![Application Pic](https://github.com/BrentGrammer/Pic_Searcher_App/blob/master/img/apppic.JPG)
 
 ## EDITING THE PHOTO LIBRARY
 User can also edit their library by clicking on EDIT LIBRARY button and delete photos in bulk or selected individually.  User can click or press the image to select the photo to be deleted.  
