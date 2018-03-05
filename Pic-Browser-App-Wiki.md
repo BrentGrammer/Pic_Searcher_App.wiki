@@ -12,5 +12,5 @@ User can also edit their library by clicking on EDIT LIBRARY button and delete p
 ![Delete Photos](https://github.com/BrentGrammer/Pic_Searcher_App/blob/master/img/delete.JPG)
 
 ## SEARCHING FOR A PHOTO IN LIBRARY
-Searches on photos in user library can be performed by entering terms into the search field input.  Search terms are matched to description captions entered when the user uploaded the photo (or updated the caption later).  Only photos that match are displayed:
+Searches on photos in user library can be performed by entering terms into the search field input - the search is live and dynamic listening for a keyup event and pulling matches directly from the database to display instantly.  Search terms are matched to description captions entered when the user uploaded the photo (or updated the caption later).  Only photos that match are displayed:
 ![search](https://github.com/BrentGrammer/Pic_Searcher_App/blob/master/img/search.JPG)
